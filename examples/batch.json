@@ -1,0 +1,24 @@
+{
+  "batch_id": "praktikum-2026-10",
+  "sender_name": "Erika Mustermann",
+  "sender_email": "erika.mustermann@mytum.de",
+  "lang": "de",
+  "forbid_phone": true,
+  "items": [
+    {
+      "slug": "01_lehrstuhl_beispiel",
+      "to": "sekretariat@example-lehrstuhl.de",
+      "subject": "Bewerbung um eine Ingenieurpraxis ab März 2027",
+      "body": "Sehr geehrte Damen und Herren,\n\nich studiere Elektrotechnik und Informationstechnik im dritten Semester und bewerbe mich um eine Ingenieurpraxis an Ihrem Lehrstuhl ab März 2027.\n\nMeinen Lebenslauf finden Sie im Anhang. Über eine Rückmeldung würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nErika Mustermann",
+      "attachments": ["examples/Lebenslauf.pdf"]
+    },
+    {
+      "slug": "02_firma_beispiel",
+      "to": "bewerbung@example-gmbh.de",
+      "cc": "",
+      "subject": "Bewerbung um ein Praktikum in der Hardwareentwicklung",
+      "body": "Sehr geehrte Damen und Herren,\n\nüber Ihre Karriereseite bin ich auf das Praktikum in der Hardwareentwicklung aufmerksam geworden und bewerbe mich hiermit.\n\nMeinen Lebenslauf finden Sie im Anhang.\n\nMit freundlichen Grüßen\nErika Mustermann",
+      "attachments": ["examples/Lebenslauf.pdf"]
+    }
+  ]
+}

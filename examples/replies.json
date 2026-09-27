@@ -1,0 +1,13 @@
+{
+  "batch_id": "praktikum-2026-10-replies",
+  "sender_name": "Erika Mustermann",
+  "sender_email": "erika.mustermann@mytum.de",
+  "lang": "de",
+  "items": [
+    {
+      "slug": "r01_lehrstuhl_beispiel",
+      "match_from": "example-lehrstuhl.de",
+      "body": "Sehr geehrte Frau Beispiel,\n\nvielen Dank für Ihre schnelle Rückmeldung. Der vorgeschlagene Termin am Dienstag um 10 Uhr passt mir gut.\n\nMit freundlichen Grüßen\nErika Mustermann"
+    }
+  ]
+}

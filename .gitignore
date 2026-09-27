@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# never commit real batches, mailboxes or credentials
+*.eml
+eml*/
+manifest.json
+*.pdf
+!examples/Lebenslauf.pdf
+scan*.json
