@@ -1,5 +1,7 @@
 # imap-drafts
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 Write emails as data, drop them into someone's Drafts folder over IMAP, and
 let that person read and send them from their own mail client.
 
